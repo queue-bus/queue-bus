@@ -15,9 +15,7 @@ Gem::Specification.new do |s|
 
   s.rubyforge_project = 'queue-bus'
 
-  s.files         = `git ls-files`.split("\n")
-  s.test_files    = `git ls-files -- {test,spec,features}/*`.split("\n")
-  s.executables   = `git ls-files -- bin/*`.split("\n").map { |f| File.basename(f) }
+  s.files         = Dir['lib/**/*.rb'] + %w[MIT-LICENSE README.mdown CHANGELOG.md]
   s.require_paths = ['lib']
 
   s.add_dependency('redis')
