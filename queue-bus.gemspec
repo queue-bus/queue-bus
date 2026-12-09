@@ -15,7 +15,7 @@ Gem::Specification.new do |s|
 
   s.rubyforge_project = 'queue-bus'
 
-  s.files         = Dir['lib/**/*.rb'] + %w[MIT-LICENSE README.mdown CHANGELOG.md]
+  s.files         = Dir['lib/**/*'].select { |f| File.file?(f) } +%w[MIT-LICENSE README.mdown CHANGELOG.md]
   s.require_paths = ['lib']
 
   s.add_dependency('redis')
